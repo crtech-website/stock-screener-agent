@@ -1,9 +1,9 @@
 {
  "market": "crypto",
- "generated_utc": "2026-12-11T15:48:31Z",
- "generated_new_york": "Friday, Dec 11, 2026, 10:48 AM New York time",
- "as_of": "2026-12-10",
- "prices_from": "the Dec 10 daily close (Dec 10, 7:00 PM New York time)",
+ "generated_utc": "2026-12-12T15:07:00Z",
+ "generated_new_york": "Saturday, Dec 12, 2026, 10:07 AM New York time",
+ "as_of": "2026-12-11",
+ "prices_from": "the Dec 11 daily close (Dec 11, 7:00 PM New York time)",
  "market_mood": "Bitcoin is below its 200-day average: the market is weak; trend strategies are paused.",
  "held_back": [
   "Oversold bounce",
@@ -19,24 +19,24 @@
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 188,
-   "win_rate_pct": 55.32,
-   "avg_win_pct": 5.63,
-   "avg_loss_pct": -9.73,
-   "avg_per_trade_pct": -1.23,
-   "market_same_days_pct": 2.1
+   "past_trades": 186,
+   "win_rate_pct": 55.38,
+   "avg_win_pct": 5.51,
+   "avg_loss_pct": -9.62,
+   "avg_per_trade_pct": -1.24,
+   "market_same_days_pct": 2.08
   },
   "connors_rsi2": {
    "label": "Connors RSI(2) pullback",
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 214,
-   "win_rate_pct": 36.45,
-   "avg_win_pct": 3.68,
-   "avg_loss_pct": -7.59,
-   "avg_per_trade_pct": -3.48,
-   "market_same_days_pct": -0.95
+   "past_trades": 209,
+   "win_rate_pct": 36.84,
+   "avg_win_pct": 3.64,
+   "avg_loss_pct": -7.61,
+   "avg_per_trade_pct": -3.46,
+   "market_same_days_pct": -0.86
   },
   "trend_breakout": {
    "label": "Trend breakout",

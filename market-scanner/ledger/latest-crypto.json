@@ -1,9 +1,9 @@
 {
  "market": "crypto",
- "generated_utc": "2026-12-14T14:55:36Z",
- "generated_new_york": "Monday, Dec 14, 2026, 9:55 AM New York time",
- "as_of": "2026-12-13",
- "prices_from": "the Dec 13 daily close (Dec 13, 7:00 PM New York time)",
+ "generated_utc": "2026-12-15T19:53:08Z",
+ "generated_new_york": "Tuesday, Dec 15, 2026, 2:53 PM New York time",
+ "as_of": "2026-12-14",
+ "prices_from": "the Dec 14 daily close (Dec 14, 7:00 PM New York time)",
  "market_mood": "Bitcoin is below its 200-day average: the market is weak; trend strategies are paused.",
  "held_back": [
   "Oversold bounce",
@@ -19,24 +19,24 @@
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 192,
-   "win_rate_pct": 55.73,
-   "avg_win_pct": 5.73,
-   "avg_loss_pct": -9.81,
-   "avg_per_trade_pct": -1.15,
-   "market_same_days_pct": 2.07
+   "past_trades": 189,
+   "win_rate_pct": 55.56,
+   "avg_win_pct": 5.63,
+   "avg_loss_pct": -9.76,
+   "avg_per_trade_pct": -1.21,
+   "market_same_days_pct": 2.03
   },
   "connors_rsi2": {
    "label": "Connors RSI(2) pullback",
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 205,
-   "win_rate_pct": 37.07,
+   "past_trades": 203,
+   "win_rate_pct": 37.44,
    "avg_win_pct": 3.57,
-   "avg_loss_pct": -7.54,
-   "avg_per_trade_pct": -3.42,
-   "market_same_days_pct": -0.87
+   "avg_loss_pct": -7.46,
+   "avg_per_trade_pct": -3.33,
+   "market_same_days_pct": -0.88
   },
   "trend_breakout": {
    "label": "Trend breakout",
@@ -44,23 +44,23 @@
    "market_filter": true,
    "verdict": "losing",
    "past_trades": 125,
-   "win_rate_pct": 29.6,
-   "avg_win_pct": 12.51,
-   "avg_loss_pct": -12.48,
-   "avg_per_trade_pct": -5.08,
-   "market_same_days_pct": -0.27
+   "win_rate_pct": 28.8,
+   "avg_win_pct": 12.43,
+   "avg_loss_pct": -12.49,
+   "avg_per_trade_pct": -5.31,
+   "market_same_days_pct": -0.29
   },
   "momentum": {
    "label": "Momentum leaders",
    "hold_days": 7,
    "market_filter": true,
    "verdict": "losing",
-   "past_trades": 173,
-   "win_rate_pct": 39.31,
-   "avg_win_pct": 9.93,
-   "avg_loss_pct": -11.99,
-   "avg_per_trade_pct": -3.37,
-   "market_same_days_pct": -0.88
+   "past_trades": 167,
+   "win_rate_pct": 38.92,
+   "avg_win_pct": 9.74,
+   "avg_loss_pct": -11.66,
+   "avg_per_trade_pct": -3.33,
+   "market_same_days_pct": -1.18
   }
  },
  "picks": []

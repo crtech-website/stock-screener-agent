@@ -1,9 +1,9 @@
 {
  "market": "crypto",
- "generated_utc": "2026-12-24T06:45:11Z",
- "generated_new_york": "Thursday, Dec 24, 2026, 1:45 AM New York time",
- "as_of": "2026-12-23",
- "prices_from": "the Dec 23 daily close (Dec 23, 7:00 PM New York time)",
+ "generated_utc": "2026-12-25T06:59:13Z",
+ "generated_new_york": "Friday, Dec 25, 2026, 1:59 AM New York time",
+ "as_of": "2026-12-24",
+ "prices_from": "the Dec 24 daily close (Dec 24, 7:00 PM New York time)",
  "market_mood": "Bitcoin is below its 200-day average: the market is weak; trend strategies are paused.",
  "held_back": [
   "Oversold bounce",
@@ -19,24 +19,24 @@
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 189,
-   "win_rate_pct": 55.56,
-   "avg_win_pct": 5.53,
-   "avg_loss_pct": -9.55,
-   "avg_per_trade_pct": -1.17,
-   "market_same_days_pct": 2.18
+   "past_trades": 193,
+   "win_rate_pct": 55.96,
+   "avg_win_pct": 5.66,
+   "avg_loss_pct": -9.65,
+   "avg_per_trade_pct": -1.08,
+   "market_same_days_pct": 2.2
   },
   "connors_rsi2": {
    "label": "Connors RSI(2) pullback",
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 199,
-   "win_rate_pct": 37.69,
+   "past_trades": 198,
+   "win_rate_pct": 37.88,
    "avg_win_pct": 3.68,
-   "avg_loss_pct": -7.3,
-   "avg_per_trade_pct": -3.16,
-   "market_same_days_pct": -1.02
+   "avg_loss_pct": -7.27,
+   "avg_per_trade_pct": -3.12,
+   "market_same_days_pct": -1.01
   },
   "trend_breakout": {
    "label": "Trend breakout",
@@ -55,12 +55,12 @@
    "hold_days": 7,
    "market_filter": true,
    "verdict": "losing",
-   "past_trades": 165,
-   "win_rate_pct": 41.21,
+   "past_trades": 168,
+   "win_rate_pct": 40.48,
    "avg_win_pct": 9.84,
-   "avg_loss_pct": -11.82,
-   "avg_per_trade_pct": -2.89,
-   "market_same_days_pct": -0.85
+   "avg_loss_pct": -11.92,
+   "avg_per_trade_pct": -3.11,
+   "market_same_days_pct": -0.92
   }
  },
  "picks": []

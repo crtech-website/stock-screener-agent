@@ -1,7 +1,7 @@
 {
  "market": "stocks",
- "generated_utc": "2026-12-25T15:56:22Z",
- "generated_new_york": "Friday, Dec 25, 2026, 10:56 AM New York time",
+ "generated_utc": "2026-12-28T19:23:25Z",
+ "generated_new_york": "Monday, Dec 28, 2026, 2:23 PM New York time",
  "as_of": "2026-12-24",
  "prices_from": "the Dec 24 market close (4:00 PM New York time)",
  "market_mood": "S&P 500 (SPY) is above its 200-day average: the overall market is in an uptrend.",
@@ -18,22 +18,22 @@
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 4476,
-   "win_rate_pct": 45.89,
-   "avg_win_pct": 12.48,
-   "avg_loss_pct": -13.93,
-   "avg_per_trade_pct": -1.81,
-   "market_same_days_pct": 0.3
+   "past_trades": 4244,
+   "win_rate_pct": 45.78,
+   "avg_win_pct": 12.13,
+   "avg_loss_pct": -13.9,
+   "avg_per_trade_pct": -1.99,
+   "market_same_days_pct": 0.34
   },
   "connors_rsi2": {
    "label": "Connors RSI(2) pullback",
    "hold_days": 5,
    "market_filter": false,
    "verdict": "unproven",
-   "past_trades": 19201,
-   "win_rate_pct": 62.96,
-   "avg_win_pct": 3.46,
-   "avg_loss_pct": -4.79,
+   "past_trades": 19140,
+   "win_rate_pct": 62.95,
+   "avg_win_pct": 3.45,
+   "avg_loss_pct": -4.78,
    "avg_per_trade_pct": 0.4,
    "market_same_days_pct": 0.14
   },
@@ -42,24 +42,24 @@
    "hold_days": 3,
    "market_filter": false,
    "verdict": "unproven",
-   "past_trades": 59025,
-   "win_rate_pct": 54.81,
+   "past_trades": 59003,
+   "win_rate_pct": 54.8,
    "avg_win_pct": 3.22,
-   "avg_loss_pct": -3.69,
+   "avg_loss_pct": -3.7,
    "avg_per_trade_pct": 0.09,
-   "market_same_days_pct": 0.06
+   "market_same_days_pct": 0.05
   },
   "trend_breakout": {
    "label": "Trend breakout",
    "hold_days": 20,
    "market_filter": true,
    "verdict": "losing",
-   "past_trades": 2436,
-   "win_rate_pct": 36.29,
+   "past_trades": 2415,
+   "win_rate_pct": 36.19,
    "avg_win_pct": 11.12,
-   "avg_loss_pct": -7.97,
+   "avg_loss_pct": -7.94,
    "avg_per_trade_pct": -1.04,
-   "market_same_days_pct": -0.72
+   "market_same_days_pct": -0.71
   },
   "momentum": {
    "label": "Momentum leaders",
@@ -71,7 +71,7 @@
    "avg_win_pct": 17.6,
    "avg_loss_pct": -15.85,
    "avg_per_trade_pct": -3.63,
-   "market_same_days_pct": -1.28
+   "market_same_days_pct": -1.29
   }
  },
  "picks": [
@@ -100,7 +100,7 @@
     "8-K 5.02 officer/director departure 2026-11-17",
     "8-K 5.02 officer/director departure 2026-11-05"
    ],
-   "latest_headline": "Sitka Gold Corp. Market Cap \u2013 TSXV:SIG - TradingView"
+   "latest_headline": "Signet Jewelers (NYSE:SIG) Shares Climb 3.9% - Here's What Happened - MarketBeat"
   },
   {
    "strategy": "ibs_reversion",
@@ -123,7 +123,7 @@
    "hold_days": 3,
    "position_pct": 10.8,
    "warnings": [],
-   "latest_headline": "BOBS270115P00020000 Interactive Stock Chart | BOBS Jan 2027 20.000 put Stock - Yahoo Finance"
+   "latest_headline": "BOBS May 2027 25.000 put (BOBS270521P00025000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada"
   },
   {
    "strategy": "ibs_reversion",
@@ -151,7 +151,7 @@
     "8-K 5.02 officer/director departure 2026-10-27",
     "8-K 5.02 officer/director departure 2026-10-01"
    ],
-   "latest_headline": "Investors Heavily Search Modexus Solutions (MOD): Here is What You Need to Know - Yahoo Finance"
+   "latest_headline": "MOD Jun 2027 85.000 call (MOD270617C00085000) stock price, news, quote and history - Yahoo Finance Australia"
   },
   {
    "strategy": "ibs_reversion",
@@ -178,7 +178,7 @@
     "dilution: 424B5 2026-12-01",
     "8-K 5.02 officer/director departure 2026-10-29"
    ],
-   "latest_headline": "TIN INN Holding AG Market Cap \u2013 SWB:TIW - TradingView"
+   "latest_headline": "PILOT CORP(NEW).PORSCHE INN.LEASE O To Go Ex-Dividend On December 29th, 2026 With 0.2112 USD Dividend Per Share - \u5bcc\u9014\u725b\u725b"
   }
  ]
 }

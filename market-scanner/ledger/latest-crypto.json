@@ -1,9 +1,9 @@
 {
  "market": "crypto",
- "generated_utc": "2027-01-01T07:40:31Z",
- "generated_new_york": "Friday, Jan 1, 2027, 2:40 AM New York time",
- "as_of": "2026-12-31",
- "prices_from": "the Dec 31 daily close (Dec 31, 7:00 PM New York time)",
+ "generated_utc": "2027-01-02T07:09:09Z",
+ "generated_new_york": "Saturday, Jan 2, 2027, 2:09 AM New York time",
+ "as_of": "2027-01-01",
+ "prices_from": "the Jan 1 daily close (Jan 1, 7:00 PM New York time)",
  "market_mood": "Bitcoin is below its 200-day average: the market is weak; trend strategies are paused.",
  "held_back": [
   "Oversold bounce",
@@ -19,12 +19,12 @@
    "hold_days": 5,
    "market_filter": false,
    "verdict": "losing",
-   "past_trades": 202,
-   "win_rate_pct": 55.94,
-   "avg_win_pct": 5.77,
-   "avg_loss_pct": -9.68,
-   "avg_per_trade_pct": -1.04,
-   "market_same_days_pct": 2.17
+   "past_trades": 205,
+   "win_rate_pct": 56.1,
+   "avg_win_pct": 5.7,
+   "avg_loss_pct": -9.77,
+   "avg_per_trade_pct": -1.09,
+   "market_same_days_pct": 2.04
   },
   "connors_rsi2": {
    "label": "Connors RSI(2) pullback",
